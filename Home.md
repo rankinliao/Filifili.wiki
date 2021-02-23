@@ -4,3 +4,5 @@
 [Non-Functional Requirements Document](https://github.com/rankinliao/Filifili/wiki/Non-Functional-Requirements)
 
 [Use-Case Diagram](https://github.com/rankinliao/Filifili/wiki/Use-Case-Diagram)
+
+[Improved Use-Case Diagram](https://github.com/rankinliao/Filifili/wiki/Improved-Use-Case-Diagram)
