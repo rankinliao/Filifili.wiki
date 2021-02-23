@@ -12,3 +12,5 @@
 |9|A user should be able to modify or change the source of their videos|Med|None|
 |10|A user should be able to delete their posts, watch history, watch later, collection at any time|High|None|
 |11|A user should be able to play some small games|Med|None|
+|12|A user should be able to sign up and create a personal account|High|None|
+|13|A registered user should be able to open a membership|High|None|
