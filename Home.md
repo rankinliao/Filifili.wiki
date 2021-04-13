@@ -10,3 +10,5 @@
 [Use-Case Diagram After Prototyping](https://github.com/rankinliao/Filifili/wiki/Use-Case-Diagram-After-Prototyping)
 
 [Registration Sequence Diagram](https://github.com/rankinliao/Filifili/wiki/Registration-Sequence-Diagram)
+
+[Login Sequence Diagram](https://github.com/rankinliao/Filifili/wiki/Login-Sequence-Diagram)
