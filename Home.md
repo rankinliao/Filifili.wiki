@@ -12,3 +12,5 @@
 [Registration Sequence Diagram](https://github.com/rankinliao/Filifili/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/rankinliao/Filifili/wiki/Login-Sequence-Diagram)
+
+[UploadVideo Sequence Diagram](https://github.com/rankinliao/Filifili/wiki/UploadVideo-Sequence-Diagram)
