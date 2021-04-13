@@ -8,3 +8,5 @@
 [Improved Use-Case Diagram](https://github.com/rankinliao/Filifili/wiki/Improved-Use-Case-Diagram)
 
 [Use-Case Diagram After Prototyping](https://github.com/rankinliao/Filifili/wiki/Use-Case-Diagram-After-Prototyping)
+
+[Registration Sequence Diagram](https://github.com/rankinliao/Filifili/wiki/Registration-Sequence-Diagram)
