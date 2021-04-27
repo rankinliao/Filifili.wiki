@@ -36,3 +36,5 @@
 [Search Sequence Diagram](https://github.com/rankinliao/Filifili/wiki/Search-Sequence-Diagram)
 
 [UpdateRegistration Sequence Diagram](https://github.com/rankinliao/Filifili/wiki/UpdateRegistration-Sequence-Diagram)
+
+[Follow Sequence Diagram](https://github.com/rankinliao/Filifili/wiki/Follow-Sequence-Diagram)
