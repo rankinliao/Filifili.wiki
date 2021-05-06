@@ -19,4 +19,4 @@
 |16|A user should be able to upload and change their profile picture|Med|None|
 |17|A user should be able to modify or change the source of their videos|Med|None|
 |18|A user should be able to delete their posts, watch history, watch later, collection at any time|High|None|
-|19|A user should be able to play some small games|Med|Download or cache the necessary applets|
+|19|A user should be able to play some small games|Med|By download or cache the necessary applets|
